@@ -87,6 +87,4 @@ A backend (e.g. Firebase or Supabase) would unlock real cross-user community fea
 
 This project was inspired by a habit tracker spreadsheet created to help friends stay consistent with health and fitness goals — adaptable to exercise, diet, water intake, alcohol reduction, morning routines, or anything else. If you'd like a copy of the original spreadsheet to customise for yourself, reach out.
 
----
 
-*Built with [Claude](https://claude.ai)*
